@@ -1,5 +1,7 @@
 * [home](home)
 * [getting started](getting-started)
 * [configuration](configuration)
+  * [edge proxy](edge-proxy)
+  * [youtube setup](youtube-setup)
 * [authentication](authentication)
 * [telgram bot api](telegram-bot-api)
