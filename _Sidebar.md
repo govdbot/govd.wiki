@@ -1,3 +1,5 @@
 * [home](home)
+* [getting started](getting-started)
+* [configuration](configuration)
 * [authentication](authentication)
 * [telgram bot api](telegram-bot-api)
